@@ -1,0 +1,43 @@
+#weather{
+    height: 450px;
+    width: 400px;
+    background: rgb(255,255,255,0.3);
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    margin: 150px;
+}
+body{
+    display: flex;
+    background: linear-gradient(to right,rgb(86, 86, 185),rgb(228, 63, 151));
+    align-items: center;
+    justify-content: center;
+}
+input{
+    height: 30px;
+    width: 200px;
+    border: none;
+    border-radius: 10px;
+}
+button{
+    height: 35px;
+    width: 80px;
+    background-color: palevioletred;
+    border-radius: 20px;
+    border: none;
+    margin-left: 20px;
+
+}
+h2{
+    display: grid;
+    align-items: center;
+    justify-content: center;
+
+}
+
+#three{
+    display: flex;
+    margin: 20px;
+    gap: 120px;
+}
